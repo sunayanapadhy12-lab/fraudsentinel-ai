@@ -1,4 +1,4 @@
-# 🧠 AI Invoice Fraud Detection Agent
+# 🧠 FraudSentinal-AI
 
 **OpenEnv-style AI Agent** for automated invoice processing and fraud detection in finance workflows.
 
