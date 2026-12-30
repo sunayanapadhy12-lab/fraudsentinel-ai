@@ -1,9 +1,9 @@
 [project]
-name = "invoice-fraud-detection"
+name = "fraudsentinel-ai"
 version = "0.1.0"
 description = "AI Invoice Fraud Detection Agent"
 authors = [
-    { name = "subhamsahu06" }
+    { name = "sunayanapadhy12" }
 ]
 
 dependencies = [
